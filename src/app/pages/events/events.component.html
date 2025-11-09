@@ -1,0 +1,38 @@
+<div class="leaderboard-page">
+  <h2>Leaderboard</h2>
+
+  <!-- Filter buttons -->
+  <div class="filter-buttons">
+    <button 
+      *ngFor="let w of weeks"
+      [class.active]="activeFilter === w"
+      (click)="filterWeek(w)">
+      {{ w }}
+    </button>
+  </div>
+
+  <!-- Leaderboard table -->
+  <div class="table-container">
+    <table class="leaderboard-table">
+      <thead>
+        <tr>
+          <th>Place</th>
+          <th>Login Name</th>
+          <th>User ID</th>
+          <th>Week</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of filteredLeaderboard">
+          <td>{{ item.place }}</td>
+          <td>{{ item.loginName }}</td>
+          <td>{{ item.customerId }}</td>
+          <td>{{ item.week }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<app-events-wheel></app-events-wheel>

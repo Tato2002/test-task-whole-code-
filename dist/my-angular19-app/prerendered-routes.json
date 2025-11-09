@@ -1,0 +1,10 @@
+{
+  "routes": {
+    "/test-task": {},
+    "/test-task/events": {},
+    "/test-task/home": {},
+    "/test-task/posts": {},
+    "/test-task/todos": {},
+    "/test-task/users": {}
+  }
+}

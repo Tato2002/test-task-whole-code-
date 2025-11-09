@@ -1,0 +1,13 @@
+<div class="wheel-container">
+  <h2>Event Wheel</h2>
+
+  <div #wheel class="wheel">
+    <div class="sector" *ngFor="let s of sectors" [style.transform]="'rotate(' + ((s-1)*36) + 'deg)'">
+      {{ s }}
+    </div>
+  </div>
+
+<input type="number" [(ngModel)]="selectedNumber" placeholder="Enter sector (1-10)" [disabled]="spinning"/>
+<button (click)="spinWheel()" [disabled]="spinning">Spin</button>
+  <p class="error-message" *ngIf="errorMessage">{{ errorMessage }}</p>
+</div>

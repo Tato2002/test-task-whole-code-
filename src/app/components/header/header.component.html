@@ -1,0 +1,15 @@
+<header class="header">
+  <div class="top-row">
+    <a [routerLink]="'/home'" class="logo">MyApp</a>
+
+    <button class="menu-toggle" (click)="toggleMenu()">☰</button>
+
+    <nav class="nav-links" [class.active]="menuOpen">
+      <a [routerLink]="'/users'" class="nav-link" (click)="closeMenu()">Users</a>
+      <a [routerLink]="'/posts'" class="nav-link" (click)="closeMenu()">Posts</a>
+      <a [routerLink]="'/events'" class="nav-link" (click)="closeMenu()">Events</a>
+    </nav>
+
+    <div class="current-time">{{ currentDateTime }}</div>
+  </div>
+</header>

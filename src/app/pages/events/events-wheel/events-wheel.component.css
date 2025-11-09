@@ -1,0 +1,60 @@
+h2 {
+    margin-bottom: 80px;
+}
+
+.wheel-container {
+  width: 300px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.wheel {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid #007bff;
+  margin: 0 auto 20px;
+  position: relative;
+  transform: rotate(0deg);
+}
+
+.sector {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  top: 50%;
+  left: 50%;
+  transform-origin: 0% 0%;
+  border-right: 1px solid #333;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 5px;
+  box-sizing: border-box;
+  font-weight: bold;
+}
+input {
+  width: 140px;
+  padding: 6px;
+  margin-right: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+button {
+  margin-top: 50px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+.error-message {
+  color: red;
+  margin-top: 10px;
+}
